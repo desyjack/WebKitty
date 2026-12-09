@@ -880,7 +880,8 @@
         if(!proxy || !original || typeof storage==='undefined') return;
         function sync(){ proxy.checked=storage.getBoolean(key,fallback); proxy.disabled=original.disabled; }
         proxy.addEventListener('change',function(){
-            if(original.checked!==proxy.checked) original.click();
+            original.checked=!proxy.checked;
+            original.click();
             sync();
         });
         original.addEventListener('click',sync);
