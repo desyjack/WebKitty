@@ -16,15 +16,15 @@
     <meta property="og:title" content="DesyHost | WebKitty">
     <meta property="og:description"
         content="WebKitty is a user-friendly, feature-rich PS4 exploit host for 4.50-5.07 & 6.70 - 14.00.">
-    <meta property="og:image" content="https://desyjack.github.io/WebKitty/includes/assets/icons/webkitty.svg">
-    <meta property="og:url" content="https://desyjack.github.io/WebKitty/">
+    <meta property="og:image" content="https://desyhost.onrender.com/includes/assets/icons/webkitty.svg">
+    <meta property="og:url" content="https://desyhost.onrender.com/">
 
     <!-- Twitter / X -->
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="DesyHost | WebKitty">
     <meta name="twitter:description"
         content="WebKitty is a user-friendly, feature-rich PS4 exploit host for 4.50-5.07 & 6.70 - 14.00.">
-    <meta name="twitter:image" content="https://desyjack.github.io/WebKitty/includes/assets/icons/webkitty.svg">
+    <meta name="twitter:image" content="https://desyhost.onrender.com/includes/assets/icons/webkitty.svg">
     <link rel="icon" href="./includes/assets/icons/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" id="main-stylesheet" href="">
     <link rel="stylesheet" id="color-stylesheet" href="">
@@ -58,6 +58,53 @@
             }
         }
     </script>
+<style id="desy-v2-style">
+/* DesyHost V2 presentation layer. Original WebKitty controls and IDs remain intact. */
+#initial-screen:not(.compact){background:#071322;background:linear-gradient(145deg,#112b49 0%,#071322 55%,#0b162a 100%);color:#f3f7ff;padding:24px!important;box-sizing:border-box;}
+#desy-brand{margin:8px 0 20px;text-align:center;color:#e8f4ff;}
+#desy-brand strong{font-size:32px;letter-spacing:-1px;}
+#desy-brand strong span{color:#45c9ff;}
+#desy-brand small{display:block;color:#a7bed8;font-size:13px;letter-spacing:.5px;}
+#initial-screen:not(.compact) #pslogo{background:#102b49;border:1px solid #326a9c;border-radius:16px;max-width:100%;padding:16px 28px;color:#fff;box-shadow:0 5px 20px #071322;}
+#initial-screen:not(.compact) #ps-logo-container{padding:12px!important;background:transparent!important;}
+#initial-screen:not(.compact) #ps-logo{width:64px!important;height:64px!important;}
+#desy-start-label{display:block;font-size:24px;font-weight:bold;color:#f9fcff;line-height:1.3;}
+#desy-start-detail{display:block;font-size:13px;color:#a7bed8;margin-top:5px;}
+#initial-screen:not(.compact) #choosejb-initial,#desy-quick{border:1px solid #28486a;background:#102036!important;border-radius:12px;padding:18px!important;max-width:100%;box-sizing:border-box;}
+#desy-quick{width:480px;margin:12px 0;color:#f3f7ff;text-align:left;}
+#desy-quick h2{font-size:17px;margin:0 0 9px;color:#c8e7ff;}
+#desy-quick label{display:flex!important;align-items:center;justify-content:space-between;margin:0!important;padding:10px 0;border-bottom:1px solid #28405b;font-size:15px;line-height:1.3;}
+#desy-quick label span{display:block;max-width:85%;}
+#desy-quick label small{display:block;font-size:12px;color:#9fb4cc;margin-top:3px;font-weight:normal;}
+#desy-quick input{width:20px;height:20px;flex-shrink:0;}
+#desy-quick p{font-size:12px;color:#9fb4cc;margin:10px 0 0;}
+#initial-screen:not(.compact) #PS4FW{margin:8px!important;font-size:14px;}
+#initial-screen:not(.compact) #click-to-start-text{margin:8px!important;color:#8fcaef;font-size:15px;}
+#initial-screen:not(.compact) #updateCache{border:1px solid #4183bb;background:#133454;color:#eaf7ff;border-radius:8px;}
+#initial-screen:not(.compact) #scrollDown{position:static!important;margin:6px 0;}
+#initial-screen:not(.compact) #scrollDown:after{content:"Ferramentas e logs";display:block;color:#b6cbe2;font-size:12px;}
+#initial-screen.compact #desy-brand,#initial-screen.compact #desy-quick,#initial-screen.compact #desy-start-label,#initial-screen.compact #desy-start-detail{display:none;}
+#exploit-status-panel,#payloadsSection{border:1px solid #294967;border-radius:12px!important;}
+#DebugConsole{border:1px solid #263f5b;background:#080f1b!important;}
+#pslogo:focus,#desy-quick input:focus,#updateCache:focus,#stopAutoJb:focus,#scrollDown:focus{outline:3px solid #44c9ff;outline-offset:3px;}
+@media(min-width:800px){
+#initial-screen:not(.compact){position:relative;}
+#initial-screen:not(.compact) #desy-brand{margin-top:48px;}
+#initial-screen:not(.compact) #pslogo{min-width:380px;}
+@supports(display:grid){
+#initial-screen:not(.compact):not(.hidden){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto auto auto auto auto;grid-column-gap:24px;grid-row-gap:9px;align-content:center;align-items:center;justify-items:stretch;padding:76px 6% 20px!important;}
+#initial-screen:not(.compact) #desy-brand{grid-column:1/-1;grid-row:1;text-align:left;margin:0;}
+#initial-screen:not(.compact) #pslogo{grid-column:1;grid-row:2;min-width:0;min-height:170px;}
+#initial-screen:not(.compact) #desy-quick{grid-column:2;grid-row:2;width:100%;margin:0;align-self:stretch;}
+#initial-screen:not(.compact) #click-to-start-text{grid-column:1;grid-row:3;text-align:center;}
+#initial-screen:not(.compact) #choosejb-initial{grid-column:2;grid-row:3/6;align-self:start;}
+#initial-screen:not(.compact) #PS4FW{grid-column:1;grid-row:4;text-align:center;}
+#initial-screen:not(.compact) #stopAutoJb{grid-column:1;grid-row:5;}
+#initial-screen:not(.compact) #scrollDown{grid-column:1/-1;grid-row:6;text-align:center;justify-self:center;}
+#initial-screen:not(.compact) .secondHostBtn{grid-column:1/-1;grid-row:7;}
+}}
+@media(max-width:799px){#initial-screen:not(.compact){height:auto!important;min-height:100vh;padding-top:80px!important;}#desy-brand{margin-top:12px;}#desy-quick{width:100%;}#desy-brand strong{font-size:27px;}}
+</style>
 </head>
 
 <body class="bg-gray-900 text-white">
@@ -107,6 +154,7 @@
                 </button>
             </header>
 
+            <div id="desy-brand"><strong>Desy<span>Host</span> V2</strong><small>PS4 · WebKitty Edition · ArabPixel</small></div>
             <!-- PS Button -->
             <button id="pslogo">
                 <div id="ps-logo-container"
@@ -120,14 +168,22 @@
                         </g>
                     </svg>
                 </div>
+                <span id="desy-start-label">Iniciar HEN</span>
+                <span id="desy-start-detail">Escolha GoldHEN ou outra opção disponível</span>
             </button>
             <h3 class="text-white/70 text-lg mt-4" id="click-to-start-text"></h3>
             <button onclick="clearInterval(autoJbInterval);"
                 class="hidden mt-2 bg-red-600 hover:bg-red-700 p-3 rounded font-semibold transition-colors"
                 id="stopAutoJb">
-                Stop Auto Jailbreak
+                Parar tentativas
             </button>
 
+            <div id="desy-quick">
+                <h2>Inicialização automática</h2>
+                <label><span>Repetir em caso de falha<small>Usa o Auto-Retry original do WebKitty</small></span><input type="checkbox" id="desy-retry" aria-label="Repetir em caso de falha" disabled></label>
+                <label><span>Iniciar ao abrir o host<small>Auto-Jailbreak original</small></span><input type="checkbox" id="desy-auto" aria-label="Iniciar automaticamente" disabled></label>
+                <p>Cache offline: use o botão de atualização para instalar ou verificar. O estado depende do console.</p>
+            </div>
             <!-- Compatibility message -->
             <p id="PS4FW" class="text-white/70 text-lg mt-4 mb-6">-</p>
             <a class="hidden secondHostBtn bg-blue-600 hover:bg-blue-700 p-3 rounded font-semibold disabled:opacity-50 transition-colors text-white text-center"
@@ -486,7 +542,7 @@
         id="settings-popup-overlay">
         <div id="settings-popup"
             class="bg-gray-800 p-6 rounded-lg shadow-xl w-full max-w-lg max-h-[90vh] overflow-y-auto">
-            <h2 class="text-2xl font-bold mb-4">WebKitty settings</h2>
+            <h2 class="text-2xl font-bold mb-4">Configurações WebKitty</h2>
             <!-- Choose GoldHEN version -->
             <div id="chooseGoldHEN" class="mb-4">
                 <h3 class="text-lg font-semibold mb-2" id="ghVer">GoldHEN Versions</h3>
@@ -817,6 +873,36 @@
             }
         });
     </script>
+<script id="desy-v2-ui">
+(function(){
+    function connect(proxyId, originalId, key, fallback) {
+        var proxy=document.getElementById(proxyId), original=document.getElementById(originalId);
+        if(!proxy || !original || typeof storage==='undefined') return;
+        function sync(){ proxy.checked=storage.getBoolean(key,fallback); proxy.disabled=original.disabled; }
+        proxy.addEventListener('change',function(){
+            if(original.checked!==proxy.checked) original.click();
+            sync();
+        });
+        original.addEventListener('click',sync);
+        proxy.addEventListener('focus',sync);
+        sync();
+    }
+    document.addEventListener('DOMContentLoaded',function(){
+        if(window.abortLoading)return;
+        connect('desy-retry','autoJbRetry','autoJbRetry',true);
+        connect('desy-auto','autoJb','autoJb',false);
+        var heading=document.getElementById('desy-start-label');
+        function updateHeading(){
+            var selected=document.querySelector('input[name="hen"]:checked');
+            heading.textContent='Iniciar '+(selected?selected.value:'HEN');
+        }
+        var choices=document.querySelectorAll('input[name="hen"],input[name="hen2"]');
+        for(var i=0;i<choices.length;i++) choices[i].addEventListener('change',updateHeading);
+        document.getElementById('pslogo').addEventListener('focus',updateHeading);
+        updateHeading();
+    });
+})();
+</script>
 </body>
 
 </html>
